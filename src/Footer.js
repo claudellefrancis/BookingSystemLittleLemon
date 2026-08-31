@@ -6,7 +6,7 @@ function Footer() {
     <footer className="footer-bg">
       <div className="container footer-container">
         <img src={logo} alt="Little Lemon Logo" className="footer-logo" />
-        
+
         <div className="footer-col">
           <h4>Doormat Navigation</h4>
           <ul>
@@ -35,6 +35,10 @@ function Footer() {
             <li><a href="/">YouTube</a></li>
           </ul>
         </div>
+      </div>
+
+      <div>
+        <p>&copy; 2026 Claudelle Francis Little Lemon. All rights reserved.</p>
       </div>
     </footer>
   );

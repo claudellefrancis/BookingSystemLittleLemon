@@ -57,7 +57,7 @@ test('Submit button is disabled when form fields are invalid', () => {
       submitForm={mockSubmitForm}
     />
   );
-  
+
   const submitButton = screen.getByRole('button', { name: /On Click/i });
   expect(submitButton).toBeDisabled();
 });
